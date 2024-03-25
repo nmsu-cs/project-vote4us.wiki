@@ -1,9 +1,11 @@
 **This is our team's project, What's Waldo!**
 
 
+
 **What Does It Do?**
 
 This will be an application that allows the user to upload any image that may potentially contain Waldo from Where's Waldo, and it will identify the most "Waldo-looking" thing in that image. In order to do this, we will train a machine learing model to look for Waldo. The most Waldo-looking thing will be indicated by a circle, and the user will have the option to toggle the circle on or off. There will also be a percentage displayed that denotes how closely the image resembles Waldo.
+
 
 **How To Use What's Waldo**
 
@@ -16,9 +18,11 @@ However, this is how it should be used when it's completed:
    5. To toggle the circle on and off, select the button on the bottom left side of the interface.
    6. To upload another image, simply select the upload button and repeat!
 
+
 **Our Progress**
 
 We are currently completed with Sprint 1, and are moving on to Sprint 2!
+
 
 **Our Sprint 1 Included:**
 
@@ -26,6 +30,7 @@ We are currently completed with Sprint 1, and are moving on to Sprint 2!
    2. Planning out the structure of our project. We have created a UML class diagram for this.
    3. Establishing an agreed upon coding/commenting etiquette for our project.
    4. Finding a machine learning model library to use for the project. We will be using OpenCV.
+
 
 **Other Additional Goals** (if we get around to it)
 
