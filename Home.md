@@ -36,3 +36,8 @@ We are currently completed with Sprint 1, and are moving on to Sprint 2!
 
    1. Implement live video feed that is capable of identifying Waldo.
    2. Website implementation.
+
+**Our Sprint 2 Included:**
+   1. ran a pretrained machine learning model
+   2. image and live video input to a pretrained machine learning model
+   
