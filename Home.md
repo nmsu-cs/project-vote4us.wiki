@@ -40,4 +40,9 @@ We are currently completed with Sprint 1, and are moving on to Sprint 2!
 **Our Sprint 2 Included:**
    1. ran a pretrained machine learning model
    2. image and live video input to a pretrained machine learning model
+
+**Our Sprint 3 Included:**
+   1. developed a GUI to show pictures from the user's folder
+   2. added testData which is annotated images to be used in our YOLO model
+   3. making progress towards allowing other team members to replicate Lucas's model
    
