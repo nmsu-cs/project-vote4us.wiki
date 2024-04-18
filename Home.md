@@ -45,4 +45,10 @@ We are currently completed with Sprint 1, and are moving on to Sprint 2!
    1. developed a GUI to show pictures from the user's folder
    2. added testData which is annotated images to be used in our YOLO model
    3. making progress towards allowing other team members to replicate Lucas's model
+
+**Our Sprint 4 Included:**
+   1. making a custom trained model through 100 epochs 
+   2. updated GUI using javaFX
+   3. extended the annotated dataset from around 25ish pictures to 261
+   4. program that can actually identify a clear image waldo
    
