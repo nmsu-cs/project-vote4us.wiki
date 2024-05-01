@@ -23,7 +23,7 @@ Effort Estimation: 1-10 (from cook's page)
 
   *Elaboration:* Users should have the ability to press a live video button, which would turn on their camera or webcam depending on what they have, and be able to detect objects that look like Waldo, ranging from an actual Where's Waldo book to a real person dressed as Waldo.
 
-  *Acceptance Test:*
+  *Acceptance Test:* Turn on the webcam and show it an image of just Waldo. If it identifies it as Waldo, it works correctly. 
 
 
 **1: upload a waldo image**
