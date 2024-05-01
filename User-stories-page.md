@@ -4,7 +4,7 @@ this is our user stories page it will include:
 
 Effort Estimation: 1-3 
 
-Elaboration: a short descriptive paragraph
+Elaboration: a short description
 
 Acceptance Test: a short description of how you will validate that this story was successfully implemented
 
@@ -38,15 +38,28 @@ Acceptance Test: a short description of how you will validate that this story wa
 
 ## **3: navigate to image page**
 
-  As a user, 
+  As a user, I want to use the GUI to navigate to the page where I can identify Waldo in an image.
 
   *Effort Estimation:* 1
 
-  *Elaboration:* 
+  *Elaboration:* Users should be able to use the GUI, likely with a click of a button, to navigate to another page that will show the image that they are going to select. 
 
-  *Acceptance Test:* 
+  *Acceptance Test:* click the image page button and take you to a new page
 
 ***
+
+## **5: Select image to be processed**
+
+  As a user, once on the image page, I want to be able to select an image from my files to be processed in the program
+
+  *Effort Estimation:* 1
+
+  *Elaboration:* Users should be able to select an image once on the appropriate page. This image will then be processed in the ML model, and the processed image will be output to the image page, where users will view the image and have an option to select another image.
+
+  *Acceptance Test:* have a image ran through the model be outputted to the image page after being selected.
+
+***
+
 ## **4: detect waldo using live video**
 
   As a user, I want to be able to detect Waldo in live video using the camera or webcam connected to my computer.
