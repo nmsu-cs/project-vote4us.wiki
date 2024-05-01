@@ -15,6 +15,7 @@ Effort Estimation: 1-10 (from cook's page)
   *Acceptance Test:* upload an image with Waldo alone and see if the program can identify him.
 
 
+
 **2: detect waldo using live video**
 
   As a user, I want to be able to detect Waldo in live video using the camera or webcam connected to my computer.
