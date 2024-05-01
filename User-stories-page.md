@@ -14,7 +14,7 @@ Effort Estimation: 1-10 (from cook's page)
 
   *Acceptance Test:* upload an image with Waldo alone and see if the program can identify him.
 
-
+***
 
 **2: detect waldo using live video**
 
@@ -26,6 +26,8 @@ Effort Estimation: 1-10 (from cook's page)
 
   *Acceptance Test:* Turn on the webcam and show it an image of just Waldo. If it identifies it as Waldo, it works correctly. 
 
+
+***
 
 **1: upload a waldo image**
 
