@@ -2,7 +2,6 @@
 
 Effort Estimation: 1-10 (from cook's page)
 
-***
 **1: make a waldo finder**
 
   As a user, I want 
