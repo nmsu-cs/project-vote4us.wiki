@@ -10,7 +10,7 @@ Effort Estimation: 1-10 (from cook's page)
 
   *Elaboration:* Users should be able to use an application to find Waldo. To do this, we have to gather a lot of data, annotate that data, and then connect it to a program that will train a model through epochs that can take up to 8 hours
 
-  *Acceptance Test:* Once the model has been trained, we can inspect its output graphs and check to see if it has a good confidence threshold curve.
+  *Acceptance Test:* Once the model has been trained, we can inspect its output graphs and check to see if it has a good confidence threshold curve, if it does the model will likely work well.
 
 ***
 **2: upload a waldo image**
