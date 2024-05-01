@@ -35,7 +35,19 @@ Acceptance Test: a short description of how you will validate that this story wa
   *Acceptance Test:* upload an image with Waldo alone and see if the program can identify him.
 
 ***
-## **3: detect waldo using live video**
+
+## **3: navigate to image page**
+
+  As a user, 
+
+  *Effort Estimation:* 1
+
+  *Elaboration:* 
+
+  *Acceptance Test:* 
+
+***
+## **4: detect waldo using live video**
 
   As a user, I want to be able to detect Waldo in live video using the camera or webcam connected to my computer.
 
