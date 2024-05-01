@@ -12,4 +12,26 @@ Effort Estimation: 1-10 (from cook's page)
    and if there is an object that is above a certain threshold of Waldo percentage, 
    it will select the highest percentage above the threshold, and put a square around the object.
 
-  *Acceptance Test:* upload an image that just has waldo by himself and see if the program can identify him.
+  *Acceptance Test:* upload an image with Waldo alone and see if the program can identify him.
+
+
+**2: detect waldo using live video**
+
+  As a user, I want to be able to detect Waldo in live video using the camera or webcam connected to my computer.
+
+  *Effort Estimation:* 8
+
+  *Elaboration:* Users should have the ability to press a live video button, which would turn on their camera or webcam depending on what they have, and be able to detect objects that look like Waldo, ranging from an actual Where's Waldo book to a real person dressed as Waldo.
+
+  *Acceptance Test:*
+
+
+**1: upload a waldo image**
+
+  As a user, I want 
+
+  *Effort Estimation:* 
+
+  *Elaboration:* 
+
+  *Acceptance Test:* 
