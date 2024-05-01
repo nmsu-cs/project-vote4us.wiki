@@ -1,3 +1,3 @@
 **User Stories**
 
-  **/t 1. upload a waldo image**
+**    1. upload a waldo image**
