@@ -1,6 +1,10 @@
 **This is our team's project, What's Waldo!**
 
-
+**Team members**
+Lucas Tiede
+Ezra Lovett
+Roman Najera
+Owen Ramsey
 
 **What Does It Do?**
 
