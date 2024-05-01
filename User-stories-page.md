@@ -1,6 +1,6 @@
 **User Stories**
 
-Effort Estimation: 1-10
+Effort Estimation: 1-10 (from cook's page)
 
 **1: upload a waldo image**
 
