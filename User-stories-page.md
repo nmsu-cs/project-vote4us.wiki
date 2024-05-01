@@ -4,20 +4,20 @@ Effort Estimation: 1-10 (from cook's page)
 
 **1: make a waldo finder**
 
-  As a user, I want 
+  As a user, I want to use an application to find Waldo either in an image or through video.
 
-  *Effort Estimation:* 
+  *Effort Estimation:* 10
 
-  *Elaboration:* 
+  *Elaboration:* Users should be able to use an application to find Waldo. To do this, we have to gather a lot of data, annotate that data, and then connect it to a program that will train a model through epochs that can take up to 8 hours
 
-  *Acceptance Test:* 
+  *Acceptance Test:* Once the model has been trained, we can inspect its output graphs and check to see if it has a good confidence threshold curve.
 
 ***
-**1: upload a waldo image**
+**2: upload a waldo image**
 
   As a user, I want to be able to upload an image containing Waldo and have Waldo found in the image.
 
-  *Effort Estimation:* 9
+  *Effort Estimation:* 8
 
   *Elaboration:* Users should have the ability to select an image from their flies and upload it to the program,
    and if there is an object that is above a certain threshold of Waldo percentage, 
@@ -30,7 +30,7 @@ Effort Estimation: 1-10 (from cook's page)
 
   As a user, I want to be able to detect Waldo in live video using the camera or webcam connected to my computer.
 
-  *Effort Estimation:* 8
+  *Effort Estimation:* 7
 
   *Elaboration:* Users should have the ability to press a live video button, which would turn on their camera or webcam depending on what they have, and be able to detect objects that look like Waldo, ranging from an actual Where's Waldo book to a real person dressed as Waldo.
 
