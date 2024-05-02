@@ -39,4 +39,4 @@ However, this is how it should be used when it's completed:
 
 ## [Software Design](https://github.com/nmsu-cs/project-vote4us/wiki/Software-Design)
 
-[Verification and Validation](https://github.com/nmsu-cs/project-vote4us/wiki/Verification-and-Validation)
+## [Verification and Validation](https://github.com/nmsu-cs/project-vote4us/wiki/Verification-and-Validation)
