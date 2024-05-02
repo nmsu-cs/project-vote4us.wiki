@@ -23,3 +23,5 @@ However, this is how it should be used when it's completed:
    6. To upload another image, simply select the upload button and repeat!
 
 [Nonfunctional requirements ](https://github.com/nmsu-cs/project-vote4us/wiki/Nonfunctional-Requirements)
+
+[Sprints](https://github.com/nmsu-cs/project-vote4us/wiki/Sprints-page)
