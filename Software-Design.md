@@ -9,3 +9,7 @@
 ## **System Design Discussion:**
 
 We start by running the batch file to run the pip installs and store all the installations in the .venv file. This will then allow us to run RunModels.py and SetupML.py. Running the SetupML.py file will create the .yaml file, allowing us to train a model. That model is then used in waldoModel.py, which contains all our actual functions that output what we want, like image and video detection. RunModels.py will use those functions in conjunction with the GUI, which will be the project's final form.
+
+
+***
+**[home](https://github.com/nmsu-cs/project-vote4us/wiki)**
