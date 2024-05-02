@@ -57,3 +57,8 @@
    1. linking the GUI with image detector 
    2. refining the data set
    3. Creating the WaldoV4 Model
+
+
+***
+
+**[home](https://github.com/nmsu-cs/project-vote4us/wiki)**
