@@ -1,9 +1,9 @@
 
-
+## **Sprint 1**
 
 **Sprint 1 dates 3/17/24-3/24/24**
 
-**Our Sprint 1 Included:**
+ **Our Sprint 1 Included**
    
    1. Establishing a time to congregate to discuss and work on What's Waldo.
    2. Planning out the structure of our project. We have created a UML class diagram for this.
@@ -13,6 +13,7 @@
 
 ***
 
+## **Sprint 2**
 
 **Sprint 2 dates 3/24/24-4/4/24**
 
@@ -23,6 +24,7 @@
 
 ***
 
+## **Sprint 3**
 
 **Sprint 3 dates 4/4/24-4/11/24**
 
@@ -34,6 +36,7 @@
 
 ***
 
+## **Sprint 4**
 
 **Sprint 4 dates 4/11/24-4/18/24**
 
@@ -46,5 +49,6 @@
 
 ***
 
+## **Sprint 5**
 
 **Sprint 5 dates 4/18/24-5/2/24**
