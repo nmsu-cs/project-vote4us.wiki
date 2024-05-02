@@ -9,3 +9,7 @@
 
 
 The model trains, which improves the detector, which is just a function; the detector then searches the image and finds two objects, Waldo. If it finds Waldo, it will stop and return true. It can also see objects that are not Waldo, which it will ignore and then keep searching. However, if the detector keeps searching and still does not find Waldo, it will return false as a result.
+
+
+***
+**[home](https://github.com/nmsu-cs/project-vote4us/wiki)**
