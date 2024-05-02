@@ -29,9 +29,9 @@ However, this is how it should be used when it's completed:
 
 ## [Problem Statement](https://github.com/nmsu-cs/project-vote4us/wiki/Problem-Statement)
 
-## [User Stories](https://github.com/nmsu-cs/project-vote4us/wiki/User-stories-page)
+## [User Stories](https://github.com/nmsu-cs/project-vote4us/wiki/User-Stories)
 
-## [Sprints](https://github.com/nmsu-cs/project-vote4us/wiki/Sprints-page)
+## [Sprints](https://github.com/nmsu-cs/project-vote4us/wiki/Sprints)
 
 ## [Nonfunctional Requirements](https://github.com/nmsu-cs/project-vote4us/wiki/Nonfunctional-Requirements)
 
