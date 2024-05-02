@@ -6,7 +6,7 @@ The primary end user should be anyone. To reach that end, we want our product to
 
 **Value Proposition**
 
- Our product will create value for the customer by allowing them to find Waldo in a short amount of time. This will save them time, which is equivalent to money, so we're saving our customers money. Just Kidding! The value for the customer is the knowing the location of Waldo.
+ Our product will create value for the customer by allowing them to find Waldo in a short amount of time. This will save them time, which is equivalent to money, so we're saving our customers money. Just kidding! The value for the customer is the knowing the location of Waldo.
 
 ***
 
