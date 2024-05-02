@@ -13,7 +13,7 @@ All that is required to run the video is an okay camera that's not too pixelated
 
 **Performance**
 
-***
+
 The average performance is good, and for the video, the average FPS is probably around 20 to 30 FPS
 
 
