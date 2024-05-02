@@ -6,7 +6,7 @@ All that is required to run the video is an okay camera that's not too pixelated
 
 **Security**
 
-!!there are no meaningful security risks.!! **but i don't know actually**
+we are now using flask with GUI and that could potentially lead to a greater security risk since we are using 3rd party modules.
 
 
 ***
@@ -20,7 +20,7 @@ The average performance is good, and for the video, the average FPS is probably 
 ***
 **Usability**
 
-!!come back to me!!
+We want regular users just to be able to use the GUI and not be able to access the training data and have the ability to train a new model that's only for devs.
 
 
 ***
