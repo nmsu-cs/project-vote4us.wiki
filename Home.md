@@ -8,7 +8,7 @@ Owen Ramsey
 
 **What Does It Do?**
 
-This will be an application that allows the user to upload any image that may potentially contain Waldo from Where's Waldo, and it will identify the most "Waldo-looking" thing in that image. In order to do this, we will train a machine learing model to look for Waldo. The most Waldo-looking thing will be indicated by a circle, and the user will have the option to toggle the circle on or off. There will also be a percentage displayed that denotes how closely the image resembles Waldo.
+This will be an application that allows the user to upload any image that may potentially contain Waldo from Where's Waldo, and it will identify the most "Waldo-looking" thing in that image. In order to do this, we will train a machine learning model to look for Waldo. The most Waldo-looking thing will be indicated by a square. There will also be a percentage displayed that denotes how closely the image resembles Waldo.
 
 
 **How To Use What's Waldo**
@@ -30,6 +30,8 @@ However, this is how it should be used when it's completed:
 ## [Problem Statement](https://github.com/nmsu-cs/project-vote4us/wiki/Problem-Statement)
 
 ## [User Stories](https://github.com/nmsu-cs/project-vote4us/wiki/User-Stories)
+
+## [Domain Model](https://github.com/nmsu-cs/project-vote4us/wiki/Domain-Model)
 
 ## [Sprints](https://github.com/nmsu-cs/project-vote4us/wiki/Sprints)
 
