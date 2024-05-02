@@ -9,4 +9,7 @@ Did we build the product right? While our product is good, there is room for imp
 
 Did we build the right product? Even though implementation could have been improved, I still say yes. Our goal was simple: find Waldo. Our program can accomplish that, so we built the right product because it meets the customer's needs of finding Waldo.
 
+***
+
+
 **[home](https://github.com/nmsu-cs/project-vote4us/wiki)**
