@@ -27,3 +27,8 @@ The average performance is good, and for the video, the average FPS is probably 
 
 **Reliability**
 The camera must be reliable to get the most out of the program.
+
+
+***
+
+**[home](https://github.com/nmsu-cs/project-vote4us/wiki)**
