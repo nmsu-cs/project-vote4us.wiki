@@ -25,3 +25,5 @@ However, this is how it should be used when it's completed:
 [Nonfunctional requirements ](https://github.com/nmsu-cs/project-vote4us/wiki/Nonfunctional-Requirements)
 
 [Sprints](https://github.com/nmsu-cs/project-vote4us/wiki/Sprints-page)
+
+[User Stories](https://github.com/nmsu-cs/project-vote4us/wiki/User-stories-page)
