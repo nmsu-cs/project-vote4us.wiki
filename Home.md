@@ -22,8 +22,10 @@ However, this is how it should be used when it's completed:
    5. To toggle the circle on and off, select the button on the bottom left side of the interface.
    6. To upload another image, simply select the upload button and repeat!
 
-[Nonfunctional requirements ](https://github.com/nmsu-cs/project-vote4us/wiki/Nonfunctional-Requirements)
+[Nonfunctional Requirements ](https://github.com/nmsu-cs/project-vote4us/wiki/Nonfunctional-Requirements)
 
 [Sprints](https://github.com/nmsu-cs/project-vote4us/wiki/Sprints-page)
 
 [User Stories](https://github.com/nmsu-cs/project-vote4us/wiki/User-stories-page)
+
+[Problem Statement](https://github.com/nmsu-cs/project-vote4us/wiki/Problem-Statement)
