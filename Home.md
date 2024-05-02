@@ -38,3 +38,5 @@ However, this is how it should be used when it's completed:
 ## [Nonfunctional Requirements](https://github.com/nmsu-cs/project-vote4us/wiki/Nonfunctional-Requirements)
 
 ## [Software Design](https://github.com/nmsu-cs/project-vote4us/wiki/Software-Design)
+
+[Verification and Validation](https://github.com/nmsu-cs/project-vote4us/wiki/Verification-and-Validation)
