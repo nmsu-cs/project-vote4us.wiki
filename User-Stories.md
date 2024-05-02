@@ -81,3 +81,8 @@ Acceptance Test: a short description of how you will validate that this story wa
   *Elaboration:* Users should be able to use the GUI, likely with a click of a button, to navigate to another page that turns on whatever camera you are using on your computer and runs the Waldo identification through your camera.
 
   *Acceptance Test:*  click the button and then show the camera something that should be identified as Waldo.
+
+
+***
+
+**[home](https://github.com/nmsu-cs/project-vote4us/wiki)**
