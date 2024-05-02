@@ -13,3 +13,7 @@ The primary end user should be anyone. To reach that end, we want our product to
 **Product Core**
 
 the single thing that our product will do better than any others is find waldo!
+
+
+***
+**[home](https://github.com/nmsu-cs/project-vote4us/wiki)**
