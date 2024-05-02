@@ -12,3 +12,18 @@ there are no meaningful security risks.
 ***
 
 **Performance**
+
+***
+The average performance is good, and for the video, the average FPS is probably around 20 to 30 FPS
+
+
+***
+**Usability**
+
+!!come back to me!!
+
+
+***
+
+**Reliability**
+The camera must be reliable to get the most out of the program.
