@@ -18,7 +18,7 @@ However, this is how it should be used when it's completed:
    1. Run the application, and our What's Waldo interface should pop up.
    2. There will be the option on the bottom right to upload an image. When selected, the user will be prompted to upload an image.
    3. Select an image where you want to find Waldo and confirm the upload.
-   4. The image will be displayed in the interface, a square around Waldo will appear, and a percentage will be displayed.
+   4. The image will be displayed in the interface, a square around Waldo will appear.
    6. To upload another image, simply select the upload button and repeat!
 
 ***
