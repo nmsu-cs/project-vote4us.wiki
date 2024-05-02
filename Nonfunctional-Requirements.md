@@ -6,7 +6,7 @@ All that is required to run the video is an okay camera that's not too pixelated
 
 **Security**
 
-there are no meaningful security risks.
+!!there are no meaningful security risks.!! **but i don't know actually**
 
 
 ***
