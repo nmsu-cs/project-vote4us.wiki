@@ -48,7 +48,7 @@ Acceptance Test: a short description of how you will validate that this story wa
 
 ***
 
-## **5: Select image to be processed**
+## **4: Select image to be processed**
 
   As a user, once on the image page, I want to be able to select an image from my files to be processed in the program
 
@@ -60,7 +60,7 @@ Acceptance Test: a short description of how you will validate that this story wa
 
 ***
 
-## **4: detect waldo using live video**
+## **5: detect waldo using live video**
 
   As a user, I want to be able to detect Waldo in live video using the camera or webcam connected to my computer.
 
@@ -72,4 +72,12 @@ Acceptance Test: a short description of how you will validate that this story wa
 
 
 ***
+## **6: navigate to live video page**
 
+  As a user, I want to use the GUI to navigate to the page where I can identify Waldo in an image.
+
+  *Effort Estimation:* 1
+
+  *Elaboration:* Users should be able to use the GUI, likely with a click of a button, to navigate to another page that turns on whatever camera you are using on your computer and runs the Waldo identification through your camera.
+
+  *Acceptance Test:*  click the button and then show the camera something that should be identified as Waldo.
