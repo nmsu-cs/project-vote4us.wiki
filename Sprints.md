@@ -52,3 +52,8 @@
 ## **Sprint 5**
 
 **Sprint 5 dates 4/18/24-5/2/24**
+
+**Our Sprint 5 Included:**
+   1. linking the GUI with image detector 
+   2. refining the data set
+   3. Creating the WaldoV4 Model
